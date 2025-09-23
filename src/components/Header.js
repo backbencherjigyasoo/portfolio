@@ -1,11 +1,8 @@
-import React from 'react'
+import React from "react";
 
 const Header = () => {
-  return (
-    <div>
-      This is a header section
-    </div>
-  )
-}
+  console.log("checking something");
+  return <div>This is a header section</div>;
+};
 
-export default Header
+export default Header;
